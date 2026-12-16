@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"tka-monitoring","appId":"1:42381804785:android:e75fdfd209030456961550","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"tka-monitoring","configurations":{"android":"1:42381804785:android:e75fdfd209030456961550","web":"1:42381804785:web:fedb8d45080a789e961550"}}}}}}

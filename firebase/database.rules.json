@@ -1,0 +1,13 @@
+{
+  "rules": {
+    "monitoring": {
+      ".read": true,
+      ".write": true
+    },
+    "uji_coba": {
+      ".read": true,
+      ".write": true,
+      ".indexOn": ["timestamp"]
+    }
+  }
+}
